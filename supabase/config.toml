@@ -1,0 +1,4 @@
+project_id = "wwnjozxemkrzlbcumndl"
+
+[functions.process-business-card]
+verify_jwt = true
